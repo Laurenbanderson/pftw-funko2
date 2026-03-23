@@ -1,0 +1,30 @@
+
+/* Full page style */
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Heading for the webpage and the description for the grid */
+h1 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-align: center;
+}
+h4 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Conditional that highlights the Funkos on display */
+.displayed {
+  border: 5px solid gold !important;
+}
+
+.collection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}

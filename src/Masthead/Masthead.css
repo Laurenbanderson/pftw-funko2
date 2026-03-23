@@ -1,0 +1,15 @@
+.masthead {
+    width: 100%;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 25px, auto 20px;
+    box-sizing: border-box;
+}
+.masthead img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
